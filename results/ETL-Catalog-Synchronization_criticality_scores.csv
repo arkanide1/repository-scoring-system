@@ -1,0 +1,6 @@
+file,incoming_dependencies,outgoing_dependencies,cyclomatic_complexity,change_frequency,number_of_contributors,test_presence,technical_debt,sensitive_content,score
+scripts/extract.py,2,2,3,5,2,False,0,0,53.33
+scripts/clean.py,1,6,28,3,2,False,0,0,52.06
+scripts/error_detector.py,1,4,36,2,1,False,0,0,49.33
+scripts/transform.py,0,1,9,2,1,False,0,0,19.33
+scripts/main.py,0,4,3,1,1,False,0,0,15.5

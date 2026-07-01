@@ -1,0 +1,12 @@
+file,incoming_dependencies,outgoing_dependencies,cyclomatic_complexity,change_frequency,number_of_contributors,test_presence,technical_debt,sensitive_content,score
+pd_detector.py,0,11,18,1,1,False,0,0,50.0
+fix_images/extract_pd_v2.py,0,3,9,1,1,False,0,0,36.36
+pd_test.py,0,3,8,1,1,False,0,0,35.25
+fix_images/extract_pd.py,0,3,6,1,1,False,0,0,33.03
+pd_hog.py,0,3,5,1,1,False,0,0,31.92
+fix_images/mirror.py,0,2,4,1,1,False,0,0,30.35
+fix_images/rename.py,0,2,4,1,1,False,0,0,30.35
+test.py,0,1,4,1,1,False,0,0,29.9
+app.py,0,3,3,1,1,False,0,0,29.7
+HOG_EFFECT.py,0,4,1,1,1,False,0,0,27.93
+LBP_EFFECT.py,0,4,1,1,1,False,0,0,27.93

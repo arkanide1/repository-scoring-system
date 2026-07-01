@@ -1,0 +1,6 @@
+what about a project that score the meteorological areas on reagion according to temprature , weighter, humidity , 
+Weather Comfort Score (How comfortable is a region for outdoor activities?)
+Agricultural Suitability Score (How suitable is the weather for crops?)
+Fire Risk Score (Risk of wildfire based on weather conditions.)
+Heatwave Risk Score (Risk to the population.)
+Tourism Attractiveness Score (How favorable is the weather for tourism.)

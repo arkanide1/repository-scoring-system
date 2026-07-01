@@ -1,0 +1,77 @@
+Exercice de sélection — IA : Scoring
+
+Vous devez réaliser un exercice d’analyse et de conception autour d’un système de scoring intelligent.
+
+L’objectif est d’évaluer votre capacité à comprendre un problème métier, proposer une méthode de scoring pertinente, expliquer les critères utilisés et justifier les résultats obtenus.
+
+Sujet
+
+Vous devez concevoir un système de scoring permettant d’évaluer automatiquement un élément selon plusieurs critères.
+
+Exemples possibles :
+
+* scoring de criticité d’un fichier dans un repository ;
+* scoring de dette technique ;
+* scoring de qualité d’un projet logiciel ;
+* scoring de risque ;
+* scoring de maturité technique ;
+* scoring de conformité ;
+* scoring de priorité d’une action dans un backlog.
+
+Vous êtes libre de choisir le cas d’usage, mais vous devez le présenter clairement.
+
+Travail attendu
+
+Vous devez produire une réponse structurée comprenant :
+
+1. le contexte choisi ;
+2. l’objectif du scoring ;
+3. les critères retenus ;
+4. la pondération des critères ;
+5. la méthode de calcul du score ;
+6. l’interprétation des résultats ;
+7. un exemple concret de scoring ;
+8. les limites de votre méthode ;
+9. les risques de biais ou d’erreur ;
+10. les pistes d’amélioration possibles.
+
+Le scoring proposé doit être compréhensible, justifié et exploitable.
+
+Attendus IA
+
+Vous pouvez utiliser l’IA pour vous aider à :
+
+* identifier des critères de scoring ;
+* proposer une formule ;
+* structurer votre raisonnement ;
+* générer des exemples ;
+* challenger votre méthode ;
+* formuler les limites du modèle.
+
+
+
+Votre rendu devra suivre exactement la structure suivante :
+
+1. Compréhension du sujet
+2. Contexte retenu pour le scoring
+3. Objectif du score
+4. Critères retenus
+5. Pondération des critères
+6. Méthode de calcul
+7. Exemple concret d’application
+8. Interprétation des résultats
+9. Limites, biais et risques d’erreur
+10. Méthode d’évaluation de la pertinence du scoring
+11. Ce que j’ai fait avec l’aide de l’IA
+12. Ce qui relève de mon travail personnel
+13. Conclusion et pistes d’amélioration
+
+Contraintes de rendu
+
+Le rendu est attendu au plus tard lundi à 12h00, heure de France.
+
+Aucun retard ne sera accepté.
+
+Les consignes doivent être respectées strictement.
+
+En cas de non-respect de la structure demandée, d’absence de distinction entre travail personnel et usage de l’IA, de scoring non justifié, de critères non expliqués ou de rendu hors délai, la candidature sera désélectionnée.
